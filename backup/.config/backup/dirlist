@@ -5,5 +5,6 @@
 Downloads
 documents
 Documents
+.var/app/net.pcsx2.PCSX2/config/
 .var/app/org.yuzu_emu.yuzu/data/yuzu/nand/user/save/
 .var/app/org.yuzu_emu.yuzu/data/yuzu/nand/system/save/
